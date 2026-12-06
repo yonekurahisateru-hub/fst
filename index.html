@@ -476,6 +476,37 @@
   .schedule-dl a:hover{color:var(--navy-deep);}
   .schedule-dl a:hover::before{transform:scaleX(1);}
 
+  .schedule-event{
+    max-width:760px;
+    margin:0 auto 40px;
+    text-align:center;
+  }
+  .schedule-event-name{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    font-size:clamp(24px,4vw,34px);
+    letter-spacing:0.14em;
+    color:var(--white);
+  }
+  .schedule-event-meta{
+    margin-top:10px;
+    font-size:13.5px;
+    letter-spacing:0.08em;
+    color:var(--white-dim);
+  }
+  .schedule-frame.wide{max-width:760px;}
+  .schedule-frame.wide + .schedule-frame.wide{margin-top:40px;}
+  .schedule-frame a{display:block;}
+  .schedule-note{
+    max-width:760px;
+    margin:48px auto 0;
+    text-align:center;
+    font-size:13.5px;
+    line-height:2;
+    letter-spacing:0.04em;
+    color:var(--white-dim);
+  }
+
   /* ---------- News ---------- */
   .news-section{
     position:relative;
@@ -1648,9 +1679,20 @@
         <h2>トーナメントスケジュール</h2>
         <div class="rule"></div>
       </div>
-      <div class="schedule-frame reveal" style="text-align:center;padding:48px 24px;">
-        <p style="font-size:clamp(15px,2vw,18px);line-height:2;color:var(--white);">2027年1月開催のFST KITAKYUSHUと3月開催のFST6.0については<br>スケジュール確定次第お知らせします。</p>
+      <div class="schedule-event reveal">
+        <div class="schedule-event-name">FST KITAKYUSHU</div>
+        <div class="schedule-event-meta">2027.01.22 FRI — 01.24 SUN　アートホテル小倉 ニュータガワ</div>
       </div>
+      <div class="schedule-frame wide reveal">
+        <img src="kitakyushu_visual_2027.jpg" width="1320" height="1839" alt="FST KITAKYUSHU 2027年1月22日(金)〜24日(日) アートホテル小倉 ニュータガワ" loading="lazy">
+      </div>
+      <div class="schedule-frame wide reveal">
+        <a href="kitakyushu_schedule_2027.jpg" target="_blank" rel="noopener"><img src="kitakyushu_schedule_2027.jpg" width="1152" height="2048" alt="FST KITAKYUSHU イベントスケジュール 2027.01.22-24" loading="lazy"></a>
+      </div>
+      <div class="schedule-dl reveal">
+        <a href="kitakyushu_schedule_2027.jpg" target="_blank" rel="noopener">スケジュール表を拡大して見る <span>→</span></a>
+      </div>
+      <p class="schedule-note reveal">※スケジュールは変更になる場合がございます。<br>FST6.0（2027年3月19日〜22日）のスケジュールは、確定次第お知らせします。</p>
     </section>
 
   <section class="news-section" id="news">
@@ -1856,7 +1898,7 @@
 
       <div class="access-info">
         <h3>アートホテル小倉ニュータガワ</h3>
-        <div class="addr">福岡県北九州市小倉北区古船場町3-46</div>
+        <div class="addr">〒802-0082　福岡県北九州市小倉北区古船場町3-46</div>
 
         <div class="access-list">
           <div class="item">
